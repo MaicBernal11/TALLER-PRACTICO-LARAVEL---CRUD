@@ -623,7 +623,7 @@
                 <div class="col-md-6">
                     <p class="section-desc">
                         Una aplicación web completa con operaciones CRUD para marcas y vehículos,
-                        construida sobre Laravel con Blade y Bootstrap.
+                        construida sobre Laravel con Blade.
                     </p>
                 </div>
             </div>
