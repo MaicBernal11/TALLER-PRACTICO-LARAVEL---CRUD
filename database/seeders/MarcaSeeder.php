@@ -10,6 +10,6 @@ class MarcaSeeder extends Seeder
 {
     public function run(): void
     {
-        Marca::factory()->count(10)->create();
+        Marca::factory()->count(100)->create();
     }
 }

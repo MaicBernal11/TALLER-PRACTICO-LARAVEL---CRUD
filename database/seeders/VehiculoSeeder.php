@@ -13,6 +13,6 @@ class VehiculoSeeder extends Seeder
      */
     public function run(): void
     {
-         Vehiculo::factory()->count(20)->create();
+         Vehiculo::factory()->count(100)->create();
     }
 }
