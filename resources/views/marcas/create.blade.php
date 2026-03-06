@@ -1,6 +1,5 @@
-@extends('layouts.app')
+<x-app-layout>
 
-@section('content')
 
 {{-- ── ALERTA ÉXITO ── --}}
 @if(session('success'))
@@ -460,4 +459,4 @@
     }
 </script>
 
-@endsection
+</x-app-layout>

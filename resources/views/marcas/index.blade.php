@@ -1,15 +1,19 @@
-@extends('layouts.app')
-
-@section('content')
+<x-app-layout>
+    
+    
 
 {{-- ── ALERTA ÉXITO ── --}}
 @if(session('success'))
-<div class="alert d-flex align-items-center gap-2 mb-4 alert-marca" role="alert">
+<div class="alert d-flex align-items-center gap-2 mb-4 alert-marca" role="alert"> 
     <i class="bi bi-check-circle-fill"></i>
     <span>{{ session('success') }}</span>
     <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert"></button>
 </div>
 @endif
+
+<div class="container">
+
+
 
 {{-- ── CABECERA ── --}}
 <div class="marca-header d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
@@ -150,6 +154,8 @@
         </small>
         {{-- {{ $marcas->links() }} si usas paginación Laravel --}}
     </div>
+
+</div>
 
 </div>
 
@@ -488,4 +494,7 @@
     }
 </script>
 
-@endsection
+
+
+</x-app-layout>
+    
